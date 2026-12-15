@@ -1,0 +1,60 @@
+/* Route du Rhum 2026 - css/logos.css */
+
+body {
+    margin: 0;
+    background: #f4f6f7;
+    color: #1f2933;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* En-tête */
+.header {
+    background: #1a1b33;
+    border-bottom: 4px solid #f5d300;
+    padding: 20px 40px;
+}
+
+.header h1 {
+    margin: 0;
+    color: #ffffff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2rem;
+}
+
+/* Contenu principal */
+.main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 40px;
+}
+
+/* Illustrations des bateaux (div id="logo") */
+#logo {
+    background: #ffffff;
+    border: 1px solid #d8dfe3;
+    border-bottom: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#logo img {
+    min-width: 0;
+    height: auto;
+}
+
+/* Nom de la classe (div id="nomDeClasse") */
+#nomDeClasse {
+    background: #ffffff;
+    border: 1px solid #d8dfe3;
+    border-top: 3px solid #0b6e6e;
+    padding: 12px;
+    color: #1a1b33;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-align: center;
+}
+ 
