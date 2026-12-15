@@ -45,15 +45,55 @@ body {
     height: auto;
 }
 
-/* Nom de la classe (div id="nomDeClasse") */
+/* Infos de la classe (div id="nomDeClasse"), remplie par le script au survol.
+   1er h4 = nom de la classe, puis 2 h4 par voilier : le nom, puis l'année. */
 #nomDeClasse {
+    display: grid;
+    grid-template-columns: minmax(0, 220px) minmax(0, 120px);
+    justify-content: center;
     background: #ffffff;
     border: 1px solid #d8dfe3;
     border-top: 3px solid #0b6e6e;
-    padding: 12px;
-    color: #1a1b33;
+    padding: 8px 0 16px;
+}
+
+#nomDeClasse h4 {
+    margin: 0;
+    padding: 10px 16px;
+    border-bottom: 1px solid #e6ebee;
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+/* Nom du voilier : colonne de gauche */
+#nomDeClasse h4:nth-child(even) {
+    color: #1f2933;
+    font-weight: bold;
+    text-align: left;
+}
+
+/* Année : colonne de droite */
+#nomDeClasse h4:nth-child(odd) {
+    color: #5b6770;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+}
+
+/* Pas de trait sous la dernière ligne */
+#nomDeClasse h4:nth-last-child(-n+2) {
+    border-bottom: 0;
+}
+
+/* Titre : nom de la classe (le h2, ou un h4 placé en premier) */
+#nomDeClasse h2,
+#nomDeClasse h4:first-child {
+    grid-column: 1 / -1;
+    margin: 0 0 4px;
+    padding: 10px 16px;
+    border-bottom: 2px solid #d8dfe3;
+    color: #0b6e6e;
     font-family: Georgia, "Times New Roman", serif;
-    font-size: 1.3rem;
+    font-size: 1.5rem;
     font-weight: bold;
     text-align: center;
 }
